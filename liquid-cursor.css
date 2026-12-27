@@ -1,0 +1,6 @@
+.section_advantage{isolation:isolate}
+.section_advantage.is-goo-active{cursor:none}
+.section_advantage.is-goo-active a,.section_advantage.is-goo-active button{cursor:auto}
+.airenergy-goo-cursor{position:fixed;top:0;left:0;width:320px;height:320px;pointer-events:none;z-index:0;display:none;overflow:hidden;will-change:transform}
+@media (hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.airenergy-goo-cursor{display:none!important}.section_advantage.is-goo-active{cursor:auto}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.section_advantage .advantage_cursor,.section_advantage .advantage_edge-effects{display:none!important}}
